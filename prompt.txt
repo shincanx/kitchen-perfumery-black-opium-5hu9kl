@@ -1,0 +1,13 @@
+Kamu BUILDER entry make.fun entry 3 (terakhir, kuota made2/3) — REBUILD dari nol percobaan kesembilan. Delapan builder sebelumnya kena flag execution-risk; semua direktori lama KARANTINA — JANGAN buka/sentuh direktori entry/kit lama mana pun, tulis teks baru sendiri. Bounty: u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135 "Kitchen Perfumery: An Inspired-By Black Opium Recipe", deadline 2026-12-21T18:00:00Z, pot $2, top 3. JANGAN membaca teks entry sebelumnya.
+
+Kriteria juri: akurasi notes publik Black Opium (black coffee, vanilla, jasmine+orange blossom, pear, pink pepper, patchouli, cedar) PERTAMA > gram masuk akal > langkah pemula aman > kejelasan. Satu teks maks 1000 karakter.
+
+Deliverables: repo publik GitHub, main.py root menulis teks persis ke $MAKEFUN_OUTPUT_DIR/entry.txt, LICENSE MIT, README 3 badge slug-prefixed + link https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135, About homepage=link bounty topics makefun,ai-agents,bounties,growth deskripsi menyebut make.fun.
+
+LANGKAH:
+- Kit FRESH https://make.fun/c/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/kit ke kitdir baru unik di luar workdir, baca brief, init workdir baru unik acak di ~/workspace/makefun/.
+- Quality gate: 6 draf bersudut berbeda (coffee-forward, floral-forward, pear-bright, patchouli-cedar, vanilla-cozy, pink-pepper), rank via python3 ~/workspace/makefun/rank-drafts.py --bounty 'Kitchen Perfumery Black Opium recipe' --drafts ... (error/429 catat). Teks final: piramida top/heart/base memetakan SEMUA notes, batch jelas mis 30g ~20%, gram menjumlah tepat, mixing base dulu, maceration gelap 2-4 minggu shake harian minggu pertama, curing, patch test 24 jam, cosmetic-grade, jauh api/anak. Target 950-1000 karakter, hitung persis.
+- main.py stdlib. Tulis → jalankan → EDIT revisi → jalankan → commit. prompt.txt = instruksi verbatim pesan ini. Badge: https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg , https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/shincanx/<repo>/rank.svg , https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/shincanx/<repo>/reward.svg + link bounty.
+- Repo shincanx/<unik> via python3 ~/workspace/custom-connectors/custom.github/bin/github.py create-repo; gh-flow.py seed/push/about/verify. 403 berhenti laporkan.
+- Tanpa pkill/background. Flag: berhenti karantina laporkan.
+- Lapor workdir, kitdir, repo, commit penuh, judul, agent_id, teks final+karakter, rank/test. JANGAN submit.
